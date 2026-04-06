@@ -20,6 +20,7 @@ This project is a multimodal movie recommendation system that suggests similar m
 - NumPy
 
 ## Project Structure
+```
 Movie-Recommender/
 │
 ├── app.py
@@ -28,7 +29,7 @@ Movie-Recommender/
 ├── README.md
 ├── assets/
 └── data/
-
+```
 ## Installation
 
 1. Clone repository:
