@@ -20,15 +20,27 @@ This project is a multimodal movie recommendation system that suggests similar m
 - NumPy
 
 ## Project Structure
+
 ```
 Movie-Recommender/
 │
-├── app.py
-├── recommender.py
-├── requirements.txt
-├── README.md
+├── app.py                     # Streamlit UI application
+├── recommender.py             # Recommendation engine logic
+├── requirements.txt           # Python dependencies
+├── README.md                  # Project documentation
+├── .gitignore
+│
 ├── assets/
-└── data/
+│   └── styles.css             # UI styling
+│
+├── data/                      # ML artifacts and processed data
+│   ├── tmdb_movies_10k.csv
+│   ├── final_embeddings.npy
+│   ├── text_embeddings.npy
+│   ├── image_embeddings.npy
+│   ├── genre_vectors.npy
+│   ├── genre_classes.npy
+│   └── faiss_index.bin
 ```
 ## Installation
 
